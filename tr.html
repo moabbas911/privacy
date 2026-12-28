@@ -55,7 +55,7 @@
 <main>
 <nav class="langs" aria-label="Dil"><a href="https://moabbas911.github.io/privacy/" hreflang="en" lang="en">English</a><a href="https://moabbas911.github.io/privacy/fr" hreflang="fr" lang="fr">Français</a><a href="https://moabbas911.github.io/privacy/de" hreflang="de" lang="de">Deutsch</a><a href="https://moabbas911.github.io/privacy/es" hreflang="es" lang="es">Español</a><a href="https://moabbas911.github.io/privacy/pt" hreflang="pt-BR" lang="pt-BR">Português</a><a href="https://moabbas911.github.io/privacy/it" hreflang="it" lang="it">Italiano</a><a href="https://moabbas911.github.io/privacy/tr" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></nav>
 <h1>Gizlilik Politikası — TradingView için Trading Strategy Optimizer</h1>
-<p class="updated">Son güncelleme: 21 Aralık 2026 (sürüm 2.2.3)</p>
+<p class="updated">Son güncelleme: 28 Aralık 2026 (sürüm 2.2.5)</p>
 <p class="binding">Bu çeviri kolaylık için sunulmuştur. Farklılık olması halinde <a href="https://moabbas911.github.io/privacy/">İngilizce sürüm</a> geçerlidir.</p>
 
 <h2>Kısaca</h2>
@@ -68,9 +68,10 @@
 <li><strong>kayıtlı kurulumlar</strong> (bir Pro özelliği, yalnızca “Kaydet ve çalıştır”a bastığınızda): bir strateji için seçtiğiniz parametre aralıkları, adımlar ve öncelikler, ayrıca ölçüt, arama yöntemi, filtreler ve döngü sayısı;</li>
 <li><strong>çalışma sürerken bir not</strong>: hangi strateji üzerinde çalıştığı ve adı, çalışmadan önceki ayarları, grafiğe koyduğu geçici kopyaların kimlikleri, grafik düzeninin adres yolu (<code>/chart/AbCd1234/</code> gibi) ve başlama zamanı — böylece tarayıcı çalışmanın ortasında çökerse o grafiğin bir sonraki yüklenişi temizlik önerebilir. Not, çalışma normal biterse silinir. Sekme çalışmanın ortasında kapanır veya çökerse, o grafiğin bir sonraki yüklenişi notu kontrol edene (ve siz temizliği tamamlayana veya kapatana) kadar saklanır ve her durumda 30 gün sonra silinir. Çalışma sürerken sayfa ayrıca çalışmanın adını taşıyan bir tarayıcı kilidi tutar; diğer sekmeler çalışmanın hâlâ sürdüğünü bununla anlar. Tarayıcı, çalışma bitince veya sayfa kapanınca kilidi bırakır.</li>
 <li><strong>tamamlanan çalışmaların sayısı</strong> ve eklentiyi değerlendirme isteğine verdiğiniz yanıt (“Puan ver”, “Sonra” veya “Bir daha sorma”) — böylece bir kez sorar ve asla ısrar etmez;</li>
+<li><strong>hangi ayrılan dönemleri zaten gördüğünüz</strong>, örneklem dışı testi (bir Pro özelliği) kullanırsanız: stratejinin adı ve betik kimliği, sembol ve zaman dilimi, dönemin ilk ve son tarihi ve onu ne zaman gördüğünüz. Asla bir sonuç değil. Panel, aynı veride yapılan ikinci bir testin artık temiz olmadığını bununla söyleyebilir. Son 100 kayıt saklanır;</li>
 <li><strong>panelin dili</strong>, Plan → Dil bölümünden bir dil seçerseniz.</li>
 </ul>
-<p>Bu tradingview.com’un depolaması olduğu için, TradingView sayfalarında çalışan betikler — o sayfalardaki her şey gibi — onu okuyabilir. Sizinle ilgili hiçbir şey değil, strateji parametrelerinin adlarını ve değerlerini içerir. Silmek için Chrome’da tradingview.com’un site verilerini temizleyin (Ayarlar → Gizlilik ve güvenlik → Site verileri). Eklentiyi kaldırmak onu silmez.</p>
+<p>Bu tradingview.com’un depolaması olduğu için, TradingView sayfalarında çalışan betikler — o sayfalardaki her şey gibi — onu okuyabilir. Stratejilerin, parametrelerin ve sembollerin adlarını, sayılar ve tarihlerle birlikte içerir; kim olduğunuzu söyleyen hiçbir şey içermez. Silmek için Chrome’da tradingview.com’un site verilerini temizleyin (Ayarlar → Gizlilik ve güvenlik → Site verileri). Eklentiyi kaldırmak onu silmez.</p>
 <p><strong>Eklentinin kendi depolamasında</strong> (web sitelerinin okuyamadığı):</p>
 <ul>
 <li><strong>Lisansınız</strong>, Pro’yu etkinleştirirseniz: lisans anahtarı, aboneliğin durumu (etkin, bitiş tarihiyle iptal edilmiş, sona ermiş, iade edilmiş vb.), aylık mı yıllık mı olduğu, Gumroad’un anahtar için saydığı etkinleştirme sayısı ve ne zaman etkinleştirilip en son ne zaman doğrulandığı.</li>
@@ -101,6 +102,7 @@
 <h2>Dışa aktardığınız dosyalar</h2>
 <p>CSV ve JSON dışa aktarımları ile parametre şablonları tarayıcınızda oluşturulur ve Chrome’un normal indirmesiyle kaydedilir. Eklenti onları asla bir yere yüklemez.</p>
 <h2>Değişiklikler</h2>
+<p>2.2.5 (28 Aralık 2026): örneklem dışı test, hangi ayrılan dönemleri zaten gördüğünüzü tradingview.com’un site depolamasında hatırlar (strateji, sembol, zaman dilimi ve tarihler; sonuç yok); böylece bir testin ne zaman artık temiz olmadığını söyleyebilir. Yeni hiçbir şey gönderilmez.</p>
 <p>2.2.3 (21 Aralık 2026): panel yedi dilde gösterilebilir; kendiniz seçtiğiniz bir dil tradingview.com’un site depolamasında hatırlanır.</p>
 <p>2.2.2 (21 Aralık 2026): eklenti ilk kurulumda bir kez hızlı başlangıç sayfası, kaldırmada kısa ve isteğe bağlı bir geri bildirim sayfası açar (bkz. “Kurulum ve kaldırma sırasında açtığı sayfalar”); bir kez değerlendirme isteyebilmek için tamamlanan çalışmaların sayısını tradingview.com’un site depolamasında tutar.</p>
 <p>2.2.0 (26 Eylül 2026): satın alma e-posta adresi artık saklanmıyor veya sayfaya gösterilmiyor; etkinleştirme notları eklendi; bir çalışma artık tradingview.com’un site depolamasında kısa bir kurtarma notu tutuyor (bir çökmeden sonra grafik kontrol edilene kadar, en fazla 30 gün saklanır); bu politika artık tradingview.com site depolamasını ve backtestler sırasında TradingView’in aldıklarını da açıklıyor. Bu politikanın daha eski bir sürümü rastgele bir kurulum kimliğinden söz ediyordu; eklenti hiçbir zaman böyle bir kimlik oluşturmadı.</p>

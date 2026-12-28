@@ -55,7 +55,7 @@
 <main>
 <nav class="langs" aria-label="Language"><a href="https://moabbas911.github.io/privacy/" hreflang="en" lang="en" aria-current="page">English</a><a href="https://moabbas911.github.io/privacy/fr" hreflang="fr" lang="fr">Français</a><a href="https://moabbas911.github.io/privacy/de" hreflang="de" lang="de">Deutsch</a><a href="https://moabbas911.github.io/privacy/es" hreflang="es" lang="es">Español</a><a href="https://moabbas911.github.io/privacy/pt" hreflang="pt-BR" lang="pt-BR">Português</a><a href="https://moabbas911.github.io/privacy/it" hreflang="it" lang="it">Italiano</a><a href="https://moabbas911.github.io/privacy/tr" hreflang="tr" lang="tr">Türkçe</a></nav>
 <h1>Privacy Policy — Trading Strategy Optimizer for TradingView</h1>
-<p class="updated">Last updated: 21 December 2026 (version 2.2.3)</p>
+<p class="updated">Last updated: 28 December 2026 (version 2.2.5)</p>
 
 <h2>The short version</h2>
 <p>The extension has no analytics, no tracking, no ads and no account of its own,
@@ -87,11 +87,17 @@ storage that belongs to tradingview.com:</p>
 <li><strong>a count of finished runs</strong>, and whether you answered the one-time request
   to rate the extension ("Rate it", "Later" or "Don't ask again"), so that it
   asks once and never nags;</li>
+<li><strong>which held-out periods you have already seen</strong>, if you use the out-of-sample
+  test (a Pro feature): the strategy's name and script id, the symbol and
+  timeframe, the first and last date of the period, and when you saw it. Never a
+  result. It is what lets the panel say that a second test on the same data is
+  not a clean one. The latest 100 are kept;</li>
 <li><strong>the panel's language</strong>, if you pick one under Plan → Language.</li>
 </ul>
 <p>Because this is tradingview.com's storage, scripts running on TradingView's
-pages can read it, as they can anything else on those pages. It holds strategy
-parameter names and numbers, nothing about you. To erase it, clear the site data
+pages can read it, as they can anything else on those pages. It holds the names
+of strategies, their parameters and symbols, with numbers and dates, and nothing
+that says who you are. To erase it, clear the site data
 for tradingview.com in Chrome (Settings → Privacy and security → Site data).
 Removing the extension does not clear it.</p>
 <p><strong>In the extension's own storage</strong>, which websites cannot read:</p>
@@ -164,6 +170,10 @@ or trackers of their own. Nothing else is opened or sent.</p>
 <p>CSV and JSON exports and parameter templates are created in your browser and
 saved through Chrome's normal download. The extension never uploads them.</p>
 <h2>Changes</h2>
+<p>2.2.5 (28 December 2026): the out-of-sample test remembers, in tradingview.com's
+site storage, which held-out periods you have already seen (strategy, symbol,
+timeframe and dates, no results), so it can say when a test is not clean any
+more. Nothing new is sent anywhere.</p>
 <p>2.2.3 (21 December 2026): the panel can be shown in seven languages; a language
 you pick yourself is remembered in tradingview.com's site storage.</p>
 <p>2.2.2 (21 December 2026): the extension opens a quick-start page once on first
