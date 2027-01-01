@@ -55,7 +55,7 @@
 <main>
 <nav class="langs" aria-label="Dil"><a href="https://moabbas911.github.io/privacy/" hreflang="en" lang="en">English</a><a href="https://moabbas911.github.io/privacy/fr" hreflang="fr" lang="fr">Français</a><a href="https://moabbas911.github.io/privacy/de" hreflang="de" lang="de">Deutsch</a><a href="https://moabbas911.github.io/privacy/es" hreflang="es" lang="es">Español</a><a href="https://moabbas911.github.io/privacy/pt" hreflang="pt-BR" lang="pt-BR">Português</a><a href="https://moabbas911.github.io/privacy/it" hreflang="it" lang="it">Italiano</a><a href="https://moabbas911.github.io/privacy/tr" hreflang="tr" lang="tr" aria-current="page">Türkçe</a></nav>
 <h1>Gizlilik Politikası — TradingView için Trading Strategy Optimizer</h1>
-<p class="updated">Son güncelleme: 28 Aralık 2026 (sürüm 2.2.5)</p>
+<p class="updated">Son güncelleme: 1 Ocak 2027 (sürüm 2.2.5)</p>
 <p class="binding">Bu çeviri kolaylık için sunulmuştur. Farklılık olması halinde <a href="https://moabbas911.github.io/privacy/">İngilizce sürüm</a> geçerlidir.</p>
 
 <h2>Kısaca</h2>
@@ -71,7 +71,7 @@
 <li><strong>hangi ayrılan dönemleri zaten gördüğünüz</strong>, örneklem dışı testi (bir Pro özelliği) kullanırsanız: stratejinin adı ve betik kimliği, sembol ve zaman dilimi, dönemin ilk ve son tarihi ve onu ne zaman gördüğünüz. Asla bir sonuç değil. Panel, aynı veride yapılan ikinci bir testin artık temiz olmadığını bununla söyleyebilir. Son 100 kayıt saklanır;</li>
 <li><strong>panelin dili</strong>, Plan → Dil bölümünden bir dil seçerseniz.</li>
 </ul>
-<p>Bu tradingview.com’un depolaması olduğu için, TradingView sayfalarında çalışan betikler — o sayfalardaki her şey gibi — onu okuyabilir. Stratejilerin, parametrelerin ve sembollerin adlarını, sayılar ve tarihlerle birlikte içerir; kim olduğunuzu söyleyen hiçbir şey içermez. Silmek için Chrome’da tradingview.com’un site verilerini temizleyin (Ayarlar → Gizlilik ve güvenlik → Site verileri). Eklentiyi kaldırmak onu silmez.</p>
+<p>Bu tradingview.com’un depolaması olduğu için, TradingView sayfalarında çalışan betikler — o sayfalardaki her şey gibi — onu okuyabilir. Stratejilerin, parametrelerin ve sembollerin adlarını, sayılar ve tarihlerle birlikte içerir; kim olduğunuzu söyleyen hiçbir şey içermez. Silmek için tarayıcınızda tradingview.com’un site verilerini temizleyin (Chrome’da: Ayarlar → Gizlilik ve güvenlik → Site verileri). Eklentiyi kaldırmak onu silmez.</p>
 <p><strong>Eklentinin kendi depolamasında</strong> (web sitelerinin okuyamadığı):</p>
 <ul>
 <li><strong>Lisansınız</strong>, Pro’yu etkinleştirirseniz: lisans anahtarı, aboneliğin durumu (etkin, bitiş tarihiyle iptal edilmiş, sona ermiş, iade edilmiş vb.), aylık mı yıllık mı olduğu, Gumroad’un anahtar için saydığı etkinleştirme sayısı ve ne zaman etkinleştirilip en son ne zaman doğrulandığı.</li>
@@ -80,7 +80,7 @@
 <p>Eklentiyi kaldırmak ikisini de siler. “Bu tarayıcıdan kaldır” lisansı siler ama etkinleştirme notunu korur.</p>
 <p>E-posta adresinizi, adınızı, TradingView kullanıcı adınızı veya herhangi bir ödeme bilgisini saklamaz.</p>
 <h2>Grafikte neyi okur ve değiştirir</h2>
-<p>Yalnızca <code>tradingview.com/chart/</code> sayfalarında, eklenti grafikteki Pine stratejisini okur: adını, girdilerini ve her backtestin ürettiği Strateji Test Aracı raporunu, ayrıca grafiğin sembolünü ve zaman dilimini (panelde gösterilir ve dışa aktarılan dosyalara yazılır). Bir optimizasyon sırasında stratejinin girdilerine aday ayarlar yazar ve birkaç backtestin yan yana çalışabilmesi için grafiğe stratejinin geçici kopyalarını ekler. Çalışma bitince kopyaları kaldırır ve orijinal ayarlarınızı geri koyar.</p>
+<p>Yalnızca <code>tradingview.com/chart/</code> sayfalarında, eklenti grafikteki Pine stratejisini okur: adını, girdilerini ve her backtestin ürettiği strateji raporunu, ayrıca grafiğin sembolünü ve zaman dilimini (panelde gösterilir ve dışa aktarılan dosyalara yazılır). Bir optimizasyon sırasında stratejinin girdilerine aday ayarlar yazar ve birkaç backtestin yan yana çalışabilmesi için grafiğe stratejinin geçici kopyalarını ekler. Çalışma bitince kopyaları kaldırır ve orijinal ayarlarınızı geri koyar.</p>
 <p>Diğer sayfaları veya sekmeleri, tarama geçmişinizi, TradingView hesap bilgilerinizi, şifrelerinizi, izleme listelerinizi, alarmlarınızı veya emirlerinizi okumaz.</p>
 <h2>Ağ istekleri</h2>
 <p><strong>TradingView’in gördükleri.</strong> Her backtest TradingView tarafından sizin TradingView hesabınız altında hesaplanır; dolayısıyla TradingView denenen her ayar kombinasyonunu alır — tıpkı onları stratejinin ayarlarına kendiniz yazmışsınız gibi. Eklenti bu isteklere hiçbir şey eklemez.</p>
@@ -88,20 +88,22 @@
 <p><strong>Pro plan: Gumroad ile lisans kontrolleri.</strong> Eklenti, Pro’yu satan mağazanın lisans hizmeti olan <code>api.gumroad.com</code>’a bir istek gönderir:</p>
 <ul>
 <li>bir anahtarı etkinleştirdiğinizde (önce bir kontrol, ardından — yalnızca bu tarayıcı o anahtar için daha önce hiç sayılmadıysa — etkinleştirmeyi sayan ikinci bir istek);</li>
-<li>Chrome açıkken yaklaşık 12 saatte bir, Yeniden denetle’ye bastığınızda, paneli açtığınızda saatte en fazla bir kez ve lisans iki haftadan uzun süredir doğrulanmamışken bir grafik sayfası yüklendiğinde.</li>
+<li>tarayıcı açıkken yaklaşık 12 saatte bir, Yeniden denetle’ye bastığınızda, paneli açtığınızda saatte en fazla bir kez ve lisans iki haftadan uzun süredir doğrulanmamışken bir grafik sayfası yüklendiğinde.</li>
 </ul>
 <p>Her istek lisans anahtarınızı, bu eklentinin ürün kimliğini ve bir etkinleştirmenin sayılıp sayılmayacağını belirten bir işareti içerir. Başka hiçbir şey: grafik verisi, strateji, parametre, sonuç veya tarama bilgisi yok. Gumroad’un yanıtı satın almayı tanımlar (satın alma e-posta adresini içerir); eklenti yalnızca yukarıda listelenen durum bilgilerini tutar ve gerisini atar. İsteğin Gumroad tarafından işlenmesi Gumroad’un gizlilik politikasına tabidir.</p>
+<p>Firefox’ta anahtar ancak siz izin verdikten sonra gönderilir. Eklenti, ilk kez bir anahtar girdiğinizde bunu ayrı bir sayfada sorar; ardından Firefox da sorar. Hayır derseniz hiçbir şey gönderilmez ve ücretsiz sürüm çalışmaya devam eder. Yanıtınızı istediğiniz zaman Firefox’un eklenti ayarlarından geri alabilirsiniz.</p>
 <p>Bir kontrol yapılamazsa Pro, son doğrulanmış yanıtla 14 gün çalışmaya devam eder, ardından yeniden doğrulanana kadar duraklar. İptal edilen bir abonelik, ödenen dönemin sonunda durur.</p>
-<p>“Pro’ya geç”e basmak satın alma sayfasını yeni bir sekmede açar; “Puan ver” ise eklentinin Chrome Web Store’daki yorumlarını yeni bir sekmede açar.</p>
+<p>“Pro’ya geç”e basmak satın alma sayfasını yeni bir sekmede açar; “Puan ver” ise eklentinin geldiği mağazadaki yorumlarını yeni bir sekmede açar.</p>
 <h2>Kurulum ve kaldırma sırasında açtığı sayfalar</h2>
 <ul>
 <li><strong>İlk kurulduğunda</strong>, eklentinin kendi sitesi <code>moabbas911.github.io</code> üzerinde bir hızlı başlangıç sayfasını bir kez açar. Güncellemeler bunu açmaz.</li>
-<li><strong>Kaldırıldığında</strong>, Chrome aynı sitede kısa bir “neden kaldırdınız?” sayfası açar. Adresi eklentinin sürüm numarasını taşır, başka hiçbir şeyi değil. Yanıt vermek isteğe bağlıdır; yanıt verirseniz cevabınız e-posta adresi, ad veya oturum açma toplamayan bir Google Formu’na gönderilir.</li>
+<li><strong>Kaldırıldığında</strong>, tarayıcı aynı sitede kısa bir “neden kaldırdınız?” sayfası açar. Adresi eklentinin sürüm numarasını taşır, başka hiçbir şeyi değil (Firefox’ta onu bile taşımaz). Yanıt vermek isteğe bağlıdır; yanıt verirseniz cevabınız e-posta adresi, ad veya oturum açma toplamayan bir Google Formu’na gönderilir.</li>
 </ul>
 <p>Bu sayfalar sıradan web sayfalarıdır: yüklenmeleri GitHub Pages’e normal bir ziyarettir (GitHub’ın gizlilik bildirimi kapsamındadır). Kendilerine ait analitik, çerez veya izleyicileri yoktur. Başka hiçbir şey açılmaz veya gönderilmez.</p>
 <h2>Dışa aktardığınız dosyalar</h2>
-<p>CSV ve JSON dışa aktarımları ile parametre şablonları tarayıcınızda oluşturulur ve Chrome’un normal indirmesiyle kaydedilir. Eklenti onları asla bir yere yüklemez.</p>
+<p>CSV ve JSON dışa aktarımları ile parametre şablonları tarayıcınızda oluşturulur ve tarayıcının normal indirmesiyle kaydedilir. Eklenti onları asla bir yere yüklemez.</p>
 <h2>Değişiklikler</h2>
+<p>1 Ocak 2027: bu politika artık, lisans anahtarını göndermeden önce soran Firefox sürümünü de kapsıyor. Yeni hiçbir şey saklanmaz veya gönderilmez.</p>
 <p>2.2.5 (28 Aralık 2026): örneklem dışı test, hangi ayrılan dönemleri zaten gördüğünüzü tradingview.com’un site depolamasında hatırlar (strateji, sembol, zaman dilimi ve tarihler; sonuç yok); böylece bir testin ne zaman artık temiz olmadığını söyleyebilir. Yeni hiçbir şey gönderilmez.</p>
 <p>2.2.3 (21 Aralık 2026): panel yedi dilde gösterilebilir; kendiniz seçtiğiniz bir dil tradingview.com’un site depolamasında hatırlanır.</p>
 <p>2.2.2 (21 Aralık 2026): eklenti ilk kurulumda bir kez hızlı başlangıç sayfası, kaldırmada kısa ve isteğe bağlı bir geri bildirim sayfası açar (bkz. “Kurulum ve kaldırma sırasında açtığı sayfalar”); bir kez değerlendirme isteyebilmek için tamamlanan çalışmaların sayısını tradingview.com’un site depolamasında tutar.</p>

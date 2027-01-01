@@ -55,7 +55,7 @@
 <main>
 <nav class="langs" aria-label="Sprache"><a href="https://moabbas911.github.io/privacy/" hreflang="en" lang="en">English</a><a href="https://moabbas911.github.io/privacy/fr" hreflang="fr" lang="fr">Français</a><a href="https://moabbas911.github.io/privacy/de" hreflang="de" lang="de" aria-current="page">Deutsch</a><a href="https://moabbas911.github.io/privacy/es" hreflang="es" lang="es">Español</a><a href="https://moabbas911.github.io/privacy/pt" hreflang="pt-BR" lang="pt-BR">Português</a><a href="https://moabbas911.github.io/privacy/it" hreflang="it" lang="it">Italiano</a><a href="https://moabbas911.github.io/privacy/tr" hreflang="tr" lang="tr">Türkçe</a></nav>
 <h1>Datenschutzerklärung — Trading Strategy Optimizer für TradingView</h1>
-<p class="updated">Zuletzt aktualisiert: 28. Dezember 2026 (Version 2.2.5)</p>
+<p class="updated">Zuletzt aktualisiert: 1. Januar 2027 (Version 2.2.5)</p>
 <p class="binding">Diese Übersetzung dient der Bequemlichkeit. Bei Abweichungen gilt die <a href="https://moabbas911.github.io/privacy/">englische Fassung</a>.</p>
 
 <h2>Die Kurzfassung</h2>
@@ -71,7 +71,7 @@
 <li><strong>welche zurückgehaltenen Zeiträume Sie schon gesehen haben</strong>, wenn Sie den Out-of-Sample-Test nutzen (eine Pro-Funktion): Name und Skript-ID der Strategie, Symbol und Zeiteinheit, erstes und letztes Datum des Zeitraums und wann Sie ihn gesehen haben. Nie ein Ergebnis. So kann das Panel sagen, dass ein zweiter Test auf denselben Daten nicht mehr sauber ist. Die letzten 100 bleiben gespeichert;</li>
 <li><strong>die Sprache des Panels</strong>, falls Sie unter Tarif → Sprache eine wählen.</li>
 </ul>
-<p>Da dies der Speicher von tradingview.com ist, können Skripte auf den Seiten von TradingView ihn lesen, wie alles andere auf diesen Seiten. Er enthält Namen von Strategien, Parametern und Symbolen mit Zahlen und Datumsangaben, aber nichts, was verrät, wer Sie sind. Zum Löschen entfernen Sie in Chrome die Websitedaten von tradingview.com (Einstellungen → Datenschutz und Sicherheit → Websitedaten). Das Entfernen der Erweiterung löscht ihn nicht.</p>
+<p>Da dies der Speicher von tradingview.com ist, können Skripte auf den Seiten von TradingView ihn lesen, wie alles andere auf diesen Seiten. Er enthält Namen von Strategien, Parametern und Symbolen mit Zahlen und Datumsangaben, aber nichts, was verrät, wer Sie sind. Zum Löschen entfernen Sie in Ihrem Browser die Websitedaten von tradingview.com (in Chrome: Einstellungen → Datenschutz und Sicherheit → Websitedaten). Das Entfernen der Erweiterung löscht ihn nicht.</p>
 <p><strong>Im eigenen Speicher der Erweiterung</strong>, den Websites nicht lesen können:</p>
 <ul>
 <li><strong>Ihre Lizenz</strong>, wenn Sie Pro aktivieren: der Lizenzschlüssel, der Status des Abos (aktiv, gekündigt mit Enddatum, beendet, erstattet usw.), ob es monatlich oder jährlich ist, wie viele Aktivierungen Gumroad für den Schlüssel gezählt hat, und wann er aktiviert und zuletzt bestätigt wurde.</li>
@@ -80,7 +80,7 @@
 <p>Das Entfernen der Erweiterung löscht beides. „Aus diesem Browser entfernen“ löscht die Lizenz, behält aber die Aktivierungsnotiz.</p>
 <p>Sie speichert weder Ihre E-Mail-Adresse noch Ihren Namen, Ihren TradingView-Benutzernamen oder irgendwelche Zahlungsdaten.</p>
 <h2>Was sie auf dem Chart liest und ändert</h2>
-<p>Nur auf Seiten unter <code>tradingview.com/chart/</code> liest die Erweiterung die Pine-Strategie auf dem Chart: ihren Namen, ihre Eingaben und den Bericht des Strategietesters zu jedem Backtest, dazu Symbol und Zeiteinheit des Charts (im Panel angezeigt und in exportierte Dateien geschrieben). Während einer Optimierung schreibt sie Kandidaten-Einstellungen in die Eingaben der Strategie und fügt dem Chart temporäre Kopien der Strategie hinzu, damit mehrere Backtests nebeneinander laufen. Am Ende des Laufs entfernt sie die Kopien und stellt Ihre ursprünglichen Einstellungen wieder her.</p>
+<p>Nur auf Seiten unter <code>tradingview.com/chart/</code> liest die Erweiterung die Pine-Strategie auf dem Chart: ihren Namen, ihre Eingaben und den Strategiebericht zu jedem Backtest, dazu Symbol und Zeiteinheit des Charts (im Panel angezeigt und in exportierte Dateien geschrieben). Während einer Optimierung schreibt sie Kandidaten-Einstellungen in die Eingaben der Strategie und fügt dem Chart temporäre Kopien der Strategie hinzu, damit mehrere Backtests nebeneinander laufen. Am Ende des Laufs entfernt sie die Kopien und stellt Ihre ursprünglichen Einstellungen wieder her.</p>
 <p>Sie liest keine anderen Seiten oder Tabs, nicht Ihren Browserverlauf, Ihre TradingView-Kontodaten, Passwörter, Watchlists, Alarme oder Orders.</p>
 <h2>Netzwerkanfragen</h2>
 <p><strong>Was TradingView sieht.</strong> Jeder Backtest wird von TradingView unter Ihrem TradingView-Konto berechnet, TradingView erhält also jede getestete Kombination von Einstellungen — genau so, als würden Sie sie selbst in die Einstellungen der Strategie eintippen. Die Erweiterung fügt diesen Anfragen nichts hinzu.</p>
@@ -88,20 +88,22 @@
 <p><strong>Pro-Tarif: Lizenzprüfungen bei Gumroad.</strong> Die Erweiterung sendet eine Anfrage an <code>api.gumroad.com</code>, den Lizenzdienst des Shops, der Pro verkauft:</p>
 <ul>
 <li>wenn Sie einen Schlüssel aktivieren (zuerst eine Prüfung, dann — nur wenn dieser Browser für den Schlüssel noch nie gezählt wurde — eine zweite Anfrage, die die Aktivierung zählt);</li>
-<li>etwa alle 12 Stunden, während Chrome läuft, wenn Sie Erneut prüfen drücken, höchstens einmal pro Stunde beim Öffnen des Panels, und wenn eine Chartseite lädt und die Lizenz seit über zwei Wochen nicht bestätigt wurde.</li>
+<li>etwa alle 12 Stunden, während der Browser läuft, wenn Sie Erneut prüfen drücken, höchstens einmal pro Stunde beim Öffnen des Panels, und wenn eine Chartseite lädt und die Lizenz seit über zwei Wochen nicht bestätigt wurde.</li>
 </ul>
 <p>Jede Anfrage enthält Ihren Lizenzschlüssel, die Produkt-ID dieser Erweiterung und ein Kennzeichen, ob eine Aktivierung gezählt werden soll. Sonst nichts: keine Chartdaten, Strategien, Parameter, Ergebnisse oder Browserinformationen. Die Antwort von Gumroad beschreibt den Kauf (sie enthält die E-Mail-Adresse des Kaufs); die Erweiterung behält nur die oben genannten Statusangaben und verwirft den Rest. Die Verarbeitung der Anfrage durch Gumroad unterliegt der Datenschutzerklärung von Gumroad.</p>
+<p>In Firefox wird der Schlüssel erst gesendet, wenn Sie es erlaubt haben. Die Erweiterung fragt, wenn Sie zum ersten Mal einen eingeben, auf einer eigenen Seite, und danach fragt auch Firefox. Wenn Sie ablehnen, wird nichts gesendet, und die kostenlose Version funktioniert weiter. Sie können Ihre Antwort jederzeit in den Add-on-Einstellungen von Firefox zurücknehmen.</p>
 <p>Ist eine Prüfung nicht möglich, funktioniert Pro 14 Tage lang mit der zuletzt bestätigten Antwort weiter und pausiert dann, bis wieder bestätigt werden kann. Ein gekündigtes Abo endet mit dem Ende des bezahlten Zeitraums.</p>
-<p>„Pro holen“ öffnet die Kaufseite in einem neuen Tab, und „Bewerten“ öffnet die Rezensionen der Erweiterung im Chrome Web Store in einem neuen Tab.</p>
+<p>„Pro holen“ öffnet die Kaufseite in einem neuen Tab, und „Bewerten“ öffnet die Rezensionen der Erweiterung in dem Store, aus dem sie stammt, in einem neuen Tab.</p>
 <h2>Seiten, die bei Installation und Deinstallation geöffnet werden</h2>
 <ul>
 <li><strong>Bei der ersten Installation</strong> öffnet sie einmal eine Schnellstartseite auf der eigenen Website der Erweiterung, <code>moabbas911.github.io</code>. Updates öffnen sie nicht.</li>
-<li><strong>Bei der Deinstallation</strong> öffnet Chrome eine kurze Seite „Warum haben Sie deinstalliert?“ auf derselben Website. Ihre Adresse enthält die Versionsnummer der Erweiterung und sonst nichts. Antworten ist freiwillig; wenn Sie antworten, wird Ihre Antwort an ein Google-Formular gesendet, das weder E-Mail-Adresse noch Namen oder Anmeldung erfasst.</li>
+<li><strong>Bei der Deinstallation</strong> öffnet der Browser eine kurze Seite „Warum haben Sie deinstalliert?“ auf derselben Website. Ihre Adresse enthält die Versionsnummer der Erweiterung und sonst nichts (in Firefox nicht einmal die). Antworten ist freiwillig; wenn Sie antworten, wird Ihre Antwort an ein Google-Formular gesendet, das weder E-Mail-Adresse noch Namen oder Anmeldung erfasst.</li>
 </ul>
 <p>Diese Seiten sind gewöhnliche Webseiten: Sie zu laden ist ein normaler Besuch bei GitHub Pages (für den die Datenschutzerklärung von GitHub gilt). Sie haben keine eigene Analyse, keine Cookies und keine Tracker. Sonst wird nichts geöffnet oder gesendet.</p>
 <h2>Dateien, die Sie exportieren</h2>
-<p>CSV- und JSON-Exporte sowie Parametervorlagen werden in Ihrem Browser erstellt und über den normalen Download von Chrome gespeichert. Die Erweiterung lädt sie nie hoch.</p>
+<p>CSV- und JSON-Exporte sowie Parametervorlagen werden in Ihrem Browser erstellt und über den normalen Download des Browsers gespeichert. Die Erweiterung lädt sie nie hoch.</p>
 <h2>Änderungen</h2>
+<p>1. Januar 2027: Diese Erklärung gilt jetzt auch für die Firefox-Version, die fragt, bevor sie einen Lizenzschlüssel sendet. Es wird nichts Neues gespeichert oder gesendet.</p>
 <p>2.2.5 (28. Dezember 2026): Der Out-of-Sample-Test merkt sich im Websitespeicher von tradingview.com, welche zurückgehaltenen Zeiträume Sie schon gesehen haben (Strategie, Symbol, Zeiteinheit und Datumsangaben, keine Ergebnisse), damit er sagen kann, wann ein Test nicht mehr sauber ist. Es wird nichts Neues gesendet.</p>
 <p>2.2.3 (21. Dezember 2026): Das Panel kann in sieben Sprachen angezeigt werden; eine Sprache, die Sie selbst wählen, wird im Websitespeicher von tradingview.com gemerkt.</p>
 <p>2.2.2 (21. Dezember 2026): Die Erweiterung öffnet bei der ersten Installation einmal eine Schnellstartseite und bei der Deinstallation eine kurze, freiwillige Feedbackseite (siehe „Seiten, die bei Installation und Deinstallation geöffnet werden“); sie zählt abgeschlossene Läufe im Websitespeicher von tradingview.com, um einmal um eine Bewertung bitten zu können.</p>

@@ -55,7 +55,7 @@
 <main>
 <nav class="langs" aria-label="Language"><a href="https://moabbas911.github.io/privacy/" hreflang="en" lang="en" aria-current="page">English</a><a href="https://moabbas911.github.io/privacy/fr" hreflang="fr" lang="fr">Français</a><a href="https://moabbas911.github.io/privacy/de" hreflang="de" lang="de">Deutsch</a><a href="https://moabbas911.github.io/privacy/es" hreflang="es" lang="es">Español</a><a href="https://moabbas911.github.io/privacy/pt" hreflang="pt-BR" lang="pt-BR">Português</a><a href="https://moabbas911.github.io/privacy/it" hreflang="it" lang="it">Italiano</a><a href="https://moabbas911.github.io/privacy/tr" hreflang="tr" lang="tr">Türkçe</a></nav>
 <h1>Privacy Policy — Trading Strategy Optimizer for TradingView</h1>
-<p class="updated">Last updated: 28 December 2026 (version 2.2.5)</p>
+<p class="updated">Last updated: 1 January 2027 (version 2.2.5)</p>
 
 <h2>The short version</h2>
 <p>The extension has no analytics, no tracking, no ads and no account of its own,
@@ -98,7 +98,7 @@ storage that belongs to tradingview.com:</p>
 pages can read it, as they can anything else on those pages. It holds the names
 of strategies, their parameters and symbols, with numbers and dates, and nothing
 that says who you are. To erase it, clear the site data
-for tradingview.com in Chrome (Settings → Privacy and security → Site data).
+for tradingview.com in your browser (in Chrome: Settings → Privacy and security → Site data).
 Removing the extension does not clear it.</p>
 <p><strong>In the extension's own storage</strong>, which websites cannot read:</p>
 <ul>
@@ -117,7 +117,7 @@ licence but keeps the activation note.</p>
 any payment details.</p>
 <h2>What it reads and changes on the chart</h2>
 <p>On <code>tradingview.com/chart/</code> pages only, the extension reads the Pine strategy on
-the chart: its name, its inputs and the Strategy Tester report each backtest
+the chart: its name, its inputs and the strategy report each backtest
 produces, plus the chart's symbol and timeframe (shown in the panel and written
 into exported files). While
 an optimization runs it writes candidate settings to the strategy's inputs and
@@ -139,7 +139,7 @@ makes no network requests of its own.</p>
 <li>when you activate a key (a check first, then — only if this browser has not
   been counted for that key before — a second request that counts the
   activation);</li>
-<li>about every 12 hours while Chrome is running, when you press Re-check, at most
+<li>about every 12 hours while the browser is running, when you press Re-check, at most
   once an hour when you open the panel, and when a chart page loads and the
   licence has not been confirmed for over two weeks.</li>
 </ul>
@@ -149,18 +149,22 @@ parameters, results or browsing information. Gumroad's reply describes the
 purchase (it includes the purchase email address); the extension keeps only the
 status details listed above and discards the rest. Gumroad's handling of the
 request is covered by Gumroad's privacy policy.</p>
+<p>In Firefox the key is sent only after you have allowed it. The extension asks
+the first time you enter one, on a page of its own, and Firefox then asks as
+well. If you say no, nothing is sent and the free version keeps working. You can
+take your answer back at any time in Firefox's add-on settings.</p>
 <p>If a check cannot be made, Pro keeps working for 14 days on the last confirmed
 answer, then pauses until it can be confirmed again. A cancelled subscription
 stops at the end of the period that was paid for.</p>
 <p>Pressing "Get Pro" opens the purchase page in a new tab, and "Rate it" opens
-the extension's reviews on the Chrome Web Store in a new tab.</p>
+the extension's reviews, in the store it came from, in a new tab.</p>
 <h2>Pages it opens on install and uninstall</h2>
 <ul>
 <li><strong>When you first install it</strong>, it opens a quick-start page on the extension's
   own site, <code>moabbas911.github.io</code>, once. Updates do not open it.</li>
-<li><strong>When you uninstall it</strong>, Chrome opens a short "why did you uninstall?" page
+<li><strong>When you uninstall it</strong>, the browser opens a short "why did you uninstall?" page
   on the same site. Its address carries the extension's version number and
-  nothing else. Answering is optional; if you do, your answer is sent to a
+  nothing else (in Firefox, not even that). Answering is optional; if you do, your answer is sent to a
   Google Form that collects no email address, name or sign-in.</li>
 </ul>
 <p>Those pages are ordinary web pages: loading them is a normal visit to GitHub
@@ -168,8 +172,10 @@ Pages (covered by GitHub's privacy statement). They have no analytics, cookies
 or trackers of their own. Nothing else is opened or sent.</p>
 <h2>Files you export</h2>
 <p>CSV and JSON exports and parameter templates are created in your browser and
-saved through Chrome's normal download. The extension never uploads them.</p>
+saved through the browser's normal download. The extension never uploads them.</p>
 <h2>Changes</h2>
+<p>1 January 2027: this policy now also covers the Firefox version, which asks before it
+sends a licence key. Nothing new is stored or sent.</p>
 <p>2.2.5 (28 December 2026): the out-of-sample test remembers, in tradingview.com's
 site storage, which held-out periods you have already seen (strategy, symbol,
 timeframe and dates, no results), so it can say when a test is not clean any

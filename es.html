@@ -55,7 +55,7 @@
 <main>
 <nav class="langs" aria-label="Idioma"><a href="https://moabbas911.github.io/privacy/" hreflang="en" lang="en">English</a><a href="https://moabbas911.github.io/privacy/fr" hreflang="fr" lang="fr">Français</a><a href="https://moabbas911.github.io/privacy/de" hreflang="de" lang="de">Deutsch</a><a href="https://moabbas911.github.io/privacy/es" hreflang="es" lang="es" aria-current="page">Español</a><a href="https://moabbas911.github.io/privacy/pt" hreflang="pt-BR" lang="pt-BR">Português</a><a href="https://moabbas911.github.io/privacy/it" hreflang="it" lang="it">Italiano</a><a href="https://moabbas911.github.io/privacy/tr" hreflang="tr" lang="tr">Türkçe</a></nav>
 <h1>Política de privacidad — Trading Strategy Optimizer para TradingView</h1>
-<p class="updated">Última actualización: 28 de diciembre de 2026 (versión 2.2.5)</p>
+<p class="updated">Última actualización: 1 de enero de 2027 (versión 2.2.5)</p>
 <p class="binding">Traducción ofrecida por comodidad. Si hay diferencias, prevalece la <a href="https://moabbas911.github.io/privacy/">versión en inglés</a>.</p>
 
 <h2>En resumen</h2>
@@ -71,7 +71,7 @@
 <li><strong>qué periodos reservados ya has visto</strong>, si usas la prueba fuera de muestra (una función Pro): el nombre de la estrategia y el identificador de su script, el símbolo y la temporalidad, la primera y la última fecha del periodo y cuándo lo viste. Nunca un resultado. Es lo que permite al panel avisar de que una segunda prueba con los mismos datos ya no es limpia. Se conservan los 100 últimos;</li>
 <li><strong>el idioma del panel</strong>, si eliges uno en Plan → Idioma.</li>
 </ul>
-<p>Como es el almacenamiento de tradingview.com, los scripts que se ejecutan en las páginas de TradingView pueden leerlo, igual que cualquier otra cosa de esas páginas. Contiene nombres de estrategias, parámetros y símbolos, con números y fechas, y nada que diga quién eres. Para borrarlo, elimina los datos del sitio de tradingview.com en Chrome (Configuración → Privacidad y seguridad → Datos de sitios). Quitar la extensión no lo borra.</p>
+<p>Como es el almacenamiento de tradingview.com, los scripts que se ejecutan en las páginas de TradingView pueden leerlo, igual que cualquier otra cosa de esas páginas. Contiene nombres de estrategias, parámetros y símbolos, con números y fechas, y nada que diga quién eres. Para borrarlo, elimina los datos del sitio de tradingview.com en tu navegador (en Chrome: Configuración → Privacidad y seguridad → Datos de sitios). Quitar la extensión no lo borra.</p>
 <p><strong>En el almacenamiento propio de la extensión</strong>, que los sitios web no pueden leer:</p>
 <ul>
 <li><strong>Tu licencia</strong>, si activas Pro: la clave de licencia, el estado de la suscripción (activa, cancelada con su fecha de fin, terminada, reembolsada, etc.), si es mensual o anual, cuántas activaciones ha contado Gumroad para la clave, y cuándo se activó y se confirmó por última vez.</li>
@@ -80,7 +80,7 @@
 <p>Quitar la extensión borra ambas cosas. «Quitar de este navegador» borra la licencia pero conserva la nota de activación.</p>
 <p>No guarda tu dirección de correo, tu nombre, tu nombre de usuario de TradingView ni ningún dato de pago.</p>
 <h2>Qué lee y cambia en el gráfico</h2>
-<p>Solo en las páginas de <code>tradingview.com/chart/</code>, la extensión lee la estrategia Pine del gráfico: su nombre, sus parámetros y el informe del Probador de estrategias que produce cada backtest, además del símbolo y la temporalidad del gráfico (mostrados en el panel y escritos en los archivos exportados). Durante una optimización escribe ajustes candidatos en los parámetros de la estrategia y añade copias temporales de la estrategia al gráfico para que varios backtests se ejecuten a la vez. Al terminar la ejecución quita las copias y vuelve a poner tus ajustes originales.</p>
+<p>Solo en las páginas de <code>tradingview.com/chart/</code>, la extensión lee la estrategia Pine del gráfico: su nombre, sus parámetros y el informe de estrategia que produce cada backtest, además del símbolo y la temporalidad del gráfico (mostrados en el panel y escritos en los archivos exportados). Durante una optimización escribe ajustes candidatos en los parámetros de la estrategia y añade copias temporales de la estrategia al gráfico para que varios backtests se ejecuten a la vez. Al terminar la ejecución quita las copias y vuelve a poner tus ajustes originales.</p>
 <p>No lee otras páginas ni pestañas, tu historial de navegación, los datos de tu cuenta de TradingView, contraseñas, listas de seguimiento, alertas ni órdenes.</p>
 <h2>Peticiones de red</h2>
 <p><strong>Lo que ve TradingView.</strong> Cada backtest lo calcula TradingView con tu cuenta de TradingView, así que TradingView recibe cada combinación de ajustes que se prueba — igual que si la escribieras tú en los ajustes de la estrategia. La extensión no añade nada a esas peticiones.</p>
@@ -88,20 +88,22 @@
 <p><strong>Plan Pro: comprobaciones de licencia con Gumroad.</strong> La extensión envía una petición a <code>api.gumroad.com</code>, el servicio de licencias de la tienda que vende Pro:</p>
 <ul>
 <li>cuando activas una clave (primero una comprobación y luego — solo si este navegador no se ha contado antes para esa clave — una segunda petición que cuenta la activación);</li>
-<li>cada 12 horas aproximadamente mientras Chrome está abierto, cuando pulsas Volver a comprobar, como mucho una vez por hora al abrir el panel, y cuando se carga una página de gráfico y la licencia lleva más de dos semanas sin confirmarse.</li>
+<li>cada 12 horas aproximadamente mientras el navegador está abierto, cuando pulsas Volver a comprobar, como mucho una vez por hora al abrir el panel, y cuando se carga una página de gráfico y la licencia lleva más de dos semanas sin confirmarse.</li>
 </ul>
 <p>Cada petición contiene tu clave de licencia, el identificador de producto de esta extensión y un indicador de si debe contarse una activación. Nada más: ni datos del gráfico, ni estrategias, parámetros, resultados o información de navegación. La respuesta de Gumroad describe la compra (incluye el correo de la compra); la extensión solo guarda los datos de estado indicados arriba y descarta el resto. El tratamiento de la petición por parte de Gumroad se rige por la política de privacidad de Gumroad.</p>
+<p>En Firefox, la clave solo se envía después de que lo permitas. La extensión lo pregunta la primera vez que introduces una, en una página aparte, y después también lo pregunta Firefox. Si dices que no, no se envía nada y la versión gratuita sigue funcionando. Puedes retirar tu respuesta cuando quieras en los ajustes de complementos de Firefox.</p>
 <p>Si no se puede hacer una comprobación, Pro sigue funcionando 14 días con la última respuesta confirmada y luego se pausa hasta que pueda volver a confirmarse. Una suscripción cancelada termina al final del periodo pagado.</p>
-<p>Pulsar «Obtener Pro» abre la página de compra en una pestaña nueva, y «Valorar» abre las reseñas de la extensión en la Chrome Web Store en una pestaña nueva.</p>
+<p>Pulsar «Obtener Pro» abre la página de compra en una pestaña nueva, y «Valorar» abre las reseñas de la extensión, en la tienda de la que procede, en una pestaña nueva.</p>
 <h2>Páginas que abre al instalar y desinstalar</h2>
 <ul>
 <li><strong>Al instalarla por primera vez</strong>, abre una vez una página de inicio rápido en el sitio propio de la extensión, <code>moabbas911.github.io</code>. Las actualizaciones no la abren.</li>
-<li><strong>Al desinstalarla</strong>, Chrome abre una breve página «¿por qué la desinstalaste?» en el mismo sitio. Su dirección lleva el número de versión de la extensión y nada más. Responder es opcional; si respondes, tu respuesta se envía a un formulario de Google que no recoge correo, nombre ni inicio de sesión.</li>
+<li><strong>Al desinstalarla</strong>, el navegador abre una breve página «¿por qué la desinstalaste?» en el mismo sitio. Su dirección lleva el número de versión de la extensión y nada más (en Firefox, ni siquiera eso). Responder es opcional; si respondes, tu respuesta se envía a un formulario de Google que no recoge correo, nombre ni inicio de sesión.</li>
 </ul>
 <p>Esas páginas son páginas web normales: cargarlas es una visita normal a GitHub Pages (cubierta por la declaración de privacidad de GitHub). No tienen analítica, cookies ni rastreadores propios. No se abre ni se envía nada más.</p>
 <h2>Archivos que exportas</h2>
-<p>Las exportaciones CSV y JSON y las plantillas de parámetros se crean en tu navegador y se guardan con la descarga normal de Chrome. La extensión nunca las sube.</p>
+<p>Las exportaciones CSV y JSON y las plantillas de parámetros se crean en tu navegador y se guardan con la descarga normal del navegador. La extensión nunca las sube.</p>
 <h2>Cambios</h2>
+<p>1 de enero de 2027: esta política cubre ahora también la versión para Firefox, que pregunta antes de enviar una clave de licencia. No se guarda ni se envía nada nuevo.</p>
 <p>2.2.5 (28 de diciembre de 2026): la prueba fuera de muestra recuerda, en el almacenamiento del sitio tradingview.com, qué periodos reservados ya has visto (estrategia, símbolo, temporalidad y fechas, ningún resultado), para poder avisar cuando una prueba ya no es limpia. No se envía nada nuevo.</p>
 <p>2.2.3 (21 de diciembre de 2026): el panel puede mostrarse en siete idiomas; un idioma que eliges tú se recuerda en el almacenamiento del sitio tradingview.com.</p>
 <p>2.2.2 (21 de diciembre de 2026): la extensión abre una página de inicio rápido una vez al instalarla por primera vez y una breve página opcional de comentarios al desinstalarla (ver «Páginas que abre al instalar y desinstalar»); lleva un recuento de ejecuciones terminadas en el almacenamiento del sitio tradingview.com para poder pedir una valoración una sola vez.</p>
